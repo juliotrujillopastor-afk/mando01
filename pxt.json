@@ -1,0 +1,20 @@
+{
+    "name": "pxt-gamepad-v3",
+    "version": "1.0.0",
+    "description": "Extensión de MakeCode para DFRobot GamePad V3.0 (DFR0536)",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "public": true,
+    "targetVersions": {
+        "target": "6.0.0",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
